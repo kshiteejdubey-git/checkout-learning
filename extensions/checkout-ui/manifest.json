@@ -1,0 +1,7 @@
+{
+  "purchase.checkout.block.render": {},
+  "purchase.checkout.delivery-address.render-after": {},
+  "purchase.checkout.cart-line-item.render-after": {},
+  "purchase.checkout.cart-line-list.render-after": {},
+  "purchase.checkout.contact.render-after": {}
+}
